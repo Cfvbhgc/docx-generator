@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+
+# Сгенерированные шаблоны (собираются скриптом make_templates)
+backend/app/templates/*.docx
+
+# Node / Vite
+node_modules/
+dist/
+.vite/
+
+# Прочее
+.env
+.DS_Store

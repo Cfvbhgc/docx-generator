@@ -1,0 +1,15 @@
+services:
+  backend:
+    build: ./backend
+    # Порт наружу — на случай, если нужно дёрнуть API напрямую или открыть /docs.
+    ports:
+      - "8000:8000"
+    restart: unless-stopped
+
+  frontend:
+    build: ./frontend
+    ports:
+      - "8080:80"
+    depends_on:
+      - backend
+    restart: unless-stopped
